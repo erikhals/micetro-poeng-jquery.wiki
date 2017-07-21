@@ -1,4 +1,4 @@
-# Velkommen til Micetro Poeng Wiki
+# Velkommen til Micetro Poeng Bruksanvisning!
 ## Bruk
 1. Logg inn i appen med passord.
 2. Velg om du vil fortsette show eller starte nytt show.
