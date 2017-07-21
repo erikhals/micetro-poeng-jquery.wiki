@@ -13,4 +13,4 @@
 Du kan angre siste handling du gjorde ved å trykke Angre siste-knappen. 
 
 ## Poengtavle
-Du kan følge spillet ved å gå inn på [micetro-poeng.firebaseapp.com/leaderboard.html](micetro-poeng.firebaseapp.com/leaderboard.html)
+Du kan følge spillet ved å gå inn på [micetro-poeng.firebaseapp.com/leaderboard.html](http://micetro-poeng.firebaseapp.com/leaderboard.html)
